@@ -26,8 +26,6 @@ Off the keyboard: tennis, basketball, chess.
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=apple" height="40" alt="apple" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=xcode" height="40" alt="xcode" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux" />
