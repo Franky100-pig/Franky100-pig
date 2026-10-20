@@ -7,7 +7,7 @@
 
 ### About me
 
-I'm a high school student. I use GitHub as a toolbox for things I build while learning — small games, math tools, and offline toys. Still a beginner, still shipping.
+I'm a high school student. I use GitHub as a toolbox for things I build while learning — small games, math tools, and offline toys. Still a beginner, still learning.
 
 Off the keyboard: tennis, basketball, chess.
 
@@ -51,9 +51,6 @@ Off the keyboard: tennis, basketball, chess.
 
 ### Stats
 
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=Franky100-pig&theme=flat&no-frame=true&column=7" alt="trophies" />
-</p>
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=Franky100-pig&show_icons=true&count_private=true&hide_border=true" alt="stats" />
 </p>
