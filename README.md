@@ -1,13 +1,13 @@
 <div align="center">
   <h1>Hi! Franky here.</h1>
-  <p>High school student · building small tools, fixing real bugs, maintaining open source</p>
+  <p>High school student · buildin tools, fixing bugs, maintaining open source</p>
 </div>
 
 ---
 
 ### About me
 
-I'm a high school student in Guangzhou. I build tools for things I actually run into — a raycast FPS trainer, a linear algebra helper, an offline sand-and-ink sandbox — and I spend a lot of time upstream, fixing bugs in other people's projects.
+I'm a high school student. I build tools for things I actually run into — a 3D gun trainer, a linear algebra helper, an offline sand-and-ink sandbox — and I spend a lot of time upstream, fixing bugs in other public projects.
 
 I maintain [Resona](https://github.com/Exabyte-Technologies/Resona), a music vibe web app. Most of that work is security hardening, dependency audits, and keeping the deploy workflows alive.
 
@@ -45,8 +45,8 @@ Off the keyboard: tennis, basketball, chess.
 
 Most of my pull requests fall into a few buckets:
 
-- **CI and dependency security** — pip-audit scans, upgrading vulnerable pins, restoring workflows that quietly broke. I started doing this to get a red build green and kept going for the CVEs.
-- **macOS and platform quirks** — getting pychess running on Apple Silicon, shipping its app icon, fixing a `ru_maxrss` unit mix-up that reported memory 1024x too high. If it works on Linux but not on a Mac, I probably have opinions.
+- **CI and dependency security** — pip-audit scans, upgrading vulnerable parts, restoring workflows. I started doing this to get a red build green and kept going for the CVEs.
+- **macOS and platform quirks** — getting pychess running on Apple Silicon, shipping its app icon, fixing a `ru_maxrss` unit mix-up that reported memory 1024x too high. If it works on Linux but not on a Mac, I probably would like to fix it since I use Mac myself.
 - **Small bugs with a clean repro** — listener leaks, menu items that never re-enable, tournament names spilling onto the next line. I like fixes you can point at and verify.
 - **Tests that replay real cases** — real lichess games for a Racing Kings endgame bug, property-based tests, regressions that fail before the fix and pass after it.
 - **Docs and i18n** — macOS install guides, Chinese and Italian READMEs, small corrections in upstream docs.
@@ -55,7 +55,7 @@ I tend to pick small, active repos where a reviewed PR actually lands.
 
 ### Open source
 
-- **56 merged PRs** across pychess, pychess-variants, wheelgap, Resona, claude-swap, and others
+- **56 merged PRs** across pychess, pychess-variants, wheelgap, Resona....
 - **Maintainer / collaborator** on [Resona](https://github.com/Exabyte-Technologies/Resona) — security hardening, dependency audits, deploy workflows
 - Regular contributor to **pychess** — macOS support, GTK resource lifecycle fixes, game-logic bugs
 
