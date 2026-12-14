@@ -70,6 +70,20 @@ I tend to pick small, active repos where a reviewed PR actually lands.
 | [Currency-Digital-Archive](https://github.com/Franky100-pig/Currency-Digital-Archive) | A digital archive of currency from many countries and eras |
 | [agent-skills-lab](https://github.com/Franky100-pig/agent-skills-lab) | Runnable code experiments and categorized agent skills — learn by doing |
 
+### Activity
+
+<!-- activity-card: generated daily by .github/workflows/activity-card.yml; the monthly grid is on the profile itself -->
+<p>
+  <img src="https://raw.githubusercontent.com/Franky100-pig/Franky100-pig/main/activity-green.svg" alt="Contributions, streaks and active days over the last 365 days" width="1080" />
+</p>
+<details>
+<summary>orange version</summary>
+
+<p>
+  <img src="https://raw.githubusercontent.com/Franky100-pig/Franky100-pig/main/activity-orange.svg" alt="Same activity card in orange" width="1080" />
+</p>
+</details>
+
 ### Stats
 
 <p>
