@@ -14,7 +14,9 @@ I maintain [Resona](https://github.com/Exabyte-Technologies/Resona), a music vib
 Off the keyboard: tennis, basketball, chess.
 
 BTW, some of my skills were also selected by skillsdirectory.com, I am really happy!
+
 [![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/franky100-pig-data-driven-tuning/badge)](https://www.skillsdirectory.com/skills/franky100-pig-data-driven-tuning)
+
 [![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/franky100-pig-prose-rhythm/badge)](https://www.skillsdirectory.com/skills/franky100-pig-prose-rhythm)
 
 ### Things I code with
