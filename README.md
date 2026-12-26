@@ -61,7 +61,7 @@ I tend to pick small, active repos where a reviewed PR actually lands.
 
 ### Open source
 
-- **56 merged PRs** across pychess, pychess-variants, wheelgap, Resona....
+- **69 merged PRs** across pychess, pychess-variants, wheelgap, Resona, and more
 - **Maintainer / collaborator** on [Resona](https://github.com/Exabyte-Technologies/Resona) — security hardening, dependency audits, deploy workflows
 - Regular contributor to **pychess** — macOS support, GTK resource lifecycle fixes, game-logic bugs
 
@@ -70,8 +70,10 @@ I tend to pick small, active repos where a reviewed PR actually lands.
 | Project | What it is |
 |---|---|
 | [geom-aim](https://github.com/Franky100-pig/geom-aim) | Pseudo-3D raycast FPS trainer for Mac — Aim Botz, Reflex, Tracking, Peek, and a CS-style 3v3 mode |
-| [Sand-and-Ink](https://github.com/Franky100-pig/Sand-and-Ink) | Offline sandbox for unwinding: ink-wash fluid, falling-sand physics, fine-art mode. No accounts, no network |
+| [Sand-and-Ink](https://github.com/Franky100-pig/Sand-and-Ink) | Offline sandbox for unwinding — four modes: ink-wash fluid, falling sand, fine art, and a zero-spread still canvas, plus a plain-language mental-health booklet. No accounts, no network |
 | [LA-Helper](https://github.com/Franky100-pig/LA-Helper) | Linear algebra toolkit with step-by-step REF / det / inverse / LU / Ax=b — web (Pyodide) + desktop |
+| [Stats-CheatSheet](https://github.com/Franky100-pig/Stats-CheatSheet) | Bilingual (EN/中文) AP Statistics cheat-sheet site + print-ready PDFs, with a TI-Nspire companion suite ([Digital-Nspire-for-Stats](https://github.com/Franky100-pig/Digital-Nspire-for-Stats)) |
+| [CSA-CheatSheet](https://github.com/Franky100-pig/CSA-CheatSheet) | AP CSA (Java) cheat sheets — 15 print-ready PDFs, from compile errors to FRQ strategy |
 | [Resona](https://github.com/Exabyte-Technologies/Resona) | Music vibe web app — I maintain it: auth hardening, security policy, dependency audits |
 | [Currency-Digital-Archive](https://github.com/Franky100-pig/Currency-Digital-Archive) | A digital archive of currency from many countries and eras |
 | [agent-skills-lab](https://github.com/Franky100-pig/agent-skills-lab) | Runnable code experiments and categorized agent skills — learn by doing |
