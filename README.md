@@ -70,9 +70,9 @@ I tend to pick small, active repos where a reviewed PR actually lands.
 | Project | What it is |
 |---|---|
 | [osiris-daily-brief](https://github.com/Franky100-pig/osiris-daily-brief) | Daily OSINT brief auto-generated from the osirisai.live API — quakes, conflicts, ports, space weather, flights. Bilingual zh/en HTML |
-| [hifive](https://github.com/Aoody743/hifive) | HFI study assistant — course chat, notes, and an AI gateway |
+| [hifive](https://github.com/Aoody743/hifive) | HFI study assistant — course chat, notes, and an AI gateway. I collaborate on the original repo |
 | [LA-Helper](https://github.com/Franky100-pig/LA-Helper) | Linear algebra toolkit with step-by-step REF / det / inverse / LU / Ax=b — web (Pyodide) + desktop |
-| [Resona](https://github.com/Exabyte-Technologies/Resona) | Music vibe web app — I maintain it: auth hardening, security policy, dependency audits |
+| [Resona](https://github.com/Exabyte-Technologies/Resona) | Music vibe web app — co-author on the original repo: auth hardening, security policy, dependency audits |
 | [geom-aim](https://github.com/Franky100-pig/geom-aim) | Pseudo-3D raycast FPS trainer for Mac — Aim Botz, Reflex, Tracking, Peek, and a CS-style 3v3 mode |
 
 ### Activity
