@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi! Franky here.</h1>
-  <p>High school student · buildin tools, fixing bugs, maintaining open source</p>
+  <p>High school student · building tools, fixing bugs, maintaining open source</p>
 </div>
 
 ---
