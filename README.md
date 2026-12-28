@@ -44,8 +44,6 @@ BTW, some of my skills were also selected by skillsdirectory.com, I am really ha
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="js" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="sqlite" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=swift" height="40" alt="swift" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp" />
@@ -76,12 +74,10 @@ I tend to pick small, active repos where a reviewed PR actually lands.
 | Project | What it is |
 |---|---|
 | [sign-midi](https://github.com/Franky100-pig/sign-midi) | MIDI-inspired symbolic and expressive compression for American Sign Language (ASL), with an interactive Three.js 3D signing avatar studio |
-| [Mood2Music](https://github.com/Franky100-pig/Mood2Music) | Local speech-emotion to music generation pipeline (SenseVoice + wav2vec2 dimensional valence probe + ACE-Step) |
 | [geom-aim](https://github.com/Franky100-pig/geom-aim) | Pseudo-3D raycast FPS trainer for Mac — Aim Botz, Reflex, Tracking, Peek, 3v3/5v5 AI modes, and LAN co-op |
 | [Sand-and-Ink](https://github.com/Franky100-pig/Sand-and-Ink) | Offline unwinding sandbox with ink-wash fluid, falling sand, fine art, and still canvas modes — WebGL PWA + Electron desktop |
 | [LA-Helper](https://github.com/Franky100-pig/LA-Helper) | Linear algebra toolkit with step-by-step REF / det / inverse / LU / Ax=b — web (Pyodide) + desktop |
 | [PiggyPet](https://github.com/Franky100-pig/PiggyPet) | Offline native desktop virtual pet for macOS (Swift/AppKit) and Windows (C#/WinForms) |
-| [osiris-daily-brief](https://github.com/Franky100-pig/osiris-daily-brief) | Daily OSINT brief auto-generated from the osirisai.live API — quakes, conflicts, ports, space weather, flights. Bilingual zh/en HTML |
 | [Resona](https://github.com/Exabyte-Technologies/Resona) | Music vibe web app — co-author on the original repo: auth hardening, security policy, dependency audits |
 | [hifive](https://github.com/Aoody743/hifive) | HFI study assistant — course chat, notes, and an AI gateway. I collaborate on the original repo |
 
