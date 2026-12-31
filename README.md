@@ -7,11 +7,11 @@
 
 ### About me
 
-I'm a high school student. I build tools for things I actually run into — a 3D gun trainer, a linear algebra helper, an offline sand-and-ink sandbox — and I spend a lot of time upstream, fixing bugs in other public projects.
+I'm a high school student. I build tools for things I actually run into — a 3D gun trainer, a linear algebra helper, an offline sand-and-ink sandbox — and I spend a lot of time upstream, fixing bugs in other public projects by submitting PRs.
 
 I maintain [Resona](https://github.com/Exabyte-Technologies/Resona), a music vibe web app. Most of that work is security hardening, dependency audits, and keeping the deploy workflows alive.
 
-Off the keyboard: tennis, basketball, chess.
+Off the keyboard: tennis, chess, basketball, ect.
 
 BTW, some of my skills were also selected by skillsdirectory.com, I am really happy!
 
